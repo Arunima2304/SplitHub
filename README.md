@@ -5,13 +5,13 @@ Users can authenticate, create/join shared rides, place group food orders, and c
 
 Features:-
 
-🔑 Authentication: Login & signup with JWT, secure access
+🔑 Authentication
 
-🚗 Shared Rides: Create, join, leave rides; chat with ride members
+🚗 Shared Rides
 
-🍔 Group Food Orders: Create/join food groups, split cost, real-time updates
+🍔 Group Food Orders
 
-💬 Chat System: Real-time chat for rides and food groups
+💬 Chat System
 
-🖥️ Frontend: Responsive UI built with React + Vite
+🖥️ Frontend
 
