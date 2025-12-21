@@ -1,17 +1,39 @@
-SplitHub – A Platform for Shared Rides & Group Food Orders
+# SplitHub 🚗🍔
 
-SplitHub is a MERN stack web application designed to help students share rides and group food orders, reducing cost and improving convenience.
-Users can authenticate, create/join shared rides, place group food orders, and chat within groups.
+**SplitHub** is a web application designed to make life easier for students and groups! Share rides to save costs and coordinate group food orders seamlessly. Built with the MERN stack, SplitHub ensures smooth real-time interactions and secure data management. 🌟
 
-Features:-
+---
 
-🔑 Authentication
+## 🚀 Tech Stack
 
-🚗 Shared Rides
+- **Frontend:** React.js ⚛️, Tailwind CSS 🎨, React Router DOM 🧭  
+- **Backend:** Node.js 🟢, Express.js 🚂  
+- **Database:** MongoDB 🍃 with Mongoose  
+- **Authentication:** JWT 🔑, bcrypt 🔒  
+- **Tools & Utilities:** Axios 🌐, dotenv 🌱, Nodemon 🔄, CORS 🌏  
 
-🍔 Group Food Orders
 
-💬 Chat System
+## ✨ Features
 
-🖥️ Frontend
+### 🛣️ Shared Rides
+- Find students traveling the same route 🚌  
+- Split travel costs easily 💸  
+- Schedule rides and track participants 📅  
 
+### 🍔 Group Food Orders
+- Create group orders with friends 🍕  
+- Split bills automatically 💳  
+- Track order status in real-time ⏱️  
+
+### 🔒 Secure Authentication
+- User registration & login  
+- JWT-based sessions 🔑  
+- Password encryption with bcrypt 🔒  
+
+
+## 🛠️ Getting Started
+
+### Prerequisites
+- Node.js installed 🟢  
+- MongoDB instance running 🍃  
+- Git installed 🐙  
